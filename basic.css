@@ -1,0 +1,91 @@
+#upper {
+    margin-top: 25px;
+    text-align: center;
+    box-shadow: 2px 2px 10px rgba(1, 40, 40, 0.813);
+    border: 2px solid rgba(1, 85, 85, 0.459);
+    border-radius: 400px;
+    background-color: rgb(238, 246, 246);
+}
+h1{
+    margin-top: 8px;
+    margin-bottom: 0px;
+    color: rgb(1, 63, 63);
+}
+p{
+    margin-top: 5px;
+    margin-bottom: 8px;
+    color: rgba(1, 35, 35, 0.723);
+}
+#main{
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-content: space-evenly;
+    width: 600px;
+    height: 600px;
+}
+.content {
+    height: 200px;
+    width: 200px;
+    border: 2px solid rgba(16, 16, 16, 0.517);
+    border-radius: 10px;
+    cursor: pointer; 
+    opacity: 0.8; 
+    transition: 0.1s;
+}
+h2 {
+    text-align: center;
+    color: rgb(4, 42, 136);
+}
+.one {
+    background-color:rgb(0, 84, 239) ;
+}
+.two {
+    background-color: yellow;
+}
+.three {
+    background-color: rgba(245, 9, 48, 0.978);
+}
+.four {
+    background-color: rgb(64, 255, 0);
+}
+
+.flash {
+    background-color: white;
+}
+
+.mera {
+    background-color: rgb(209, 246, 154);
+}
+
+h3 {
+    text-align: center;
+    color: rgb(42, 50, 165);
+}
+
+body {
+    background-color: rgb(229, 237, 245);
+}
+
+.content:active { 
+    opacity: 1; 
+    transform: scale(1.1); 
+    box-shadow: 0 0 30px white; 
+}
+.remove {
+    display: none;
+}
+.badge {
+    position: fixed; 
+    top: 200px; 
+    left: 42%; 
+    background: linear-gradient(45deg, #2962ff, #00c853); 
+    color: white; 
+    padding: 12px 25px; 
+    border-radius: 30px; 
+    font-weight: bold; 
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);  
+}  
+
+
